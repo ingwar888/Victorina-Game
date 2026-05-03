@@ -1,0 +1,12 @@
+﻿  Source.cpp
+D:\программирование\коды C++\Victorina\Source.cpp(23,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(474,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(968,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(1418,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(1909,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(2359,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(2850,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(3300,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(3792,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+D:\программирование\коды C++\Victorina\Source.cpp(4244,12): warning C4244: аргумент: преобразование "time_t" в "unsigned int", возможна потеря данных
+  Victorina.vcxproj -> D:\программирование\коды C++\Victorina\Debug\Victorina.exe
